@@ -1,0 +1,5 @@
+GITHUB READY PROJECTS
+1. NATO Phonetic Alphabet Generator
+2. India_State_Game
+3. SnakeGame                 #we can add highscore in this 
+4. Quizzer                   #not proper error handling if API fails and can work on UX it's to basic
